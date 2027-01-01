@@ -1,0 +1,13 @@
+{
+  "name": "bioattend-pro",
+  "version": "1.0.0",
+  "description": "BioAttend Pro Attendance System",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
